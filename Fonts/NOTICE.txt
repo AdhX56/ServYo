@@ -1,0 +1,11 @@
+The font files in this folder (Ubuntu and Ubuntu Mono, the *.ttf files) are
+not part of ServYo's own source and are redistributed unmodified under their
+own licence:
+
+    Copyright 2011 Canonical Ltd.
+    Licensed under the Ubuntu Font Licence, Version 1.0.
+
+The full licence text is in LICENCE-Ubuntu-Font.txt in this folder.
+
+"Ubuntu" is a registered trademark of Canonical Ltd. ServYo is an independent
+project and is not affiliated with, authorised by, or endorsed by Canonical Ltd.

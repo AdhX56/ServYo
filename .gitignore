@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+dist/
+
+# Logs produced by build.bat
+build.log
+build_errors.log
+
+# IDE / OS
+.vs/
+*.user
+Thumbs.db
+desktop.ini
