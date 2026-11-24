@@ -34,7 +34,7 @@ if !MAJ! LSS 10 (
 
 REM ---------- 2. project files ----------
 call :log "[2/5] Checking project files"
-for %%f in (SimpleFtp.csproj Program.cs Views\MainForm.cs Views\Controls.cs Views\WinFormsServices.cs ViewModels\MainViewModel.cs ViewModels\ViewModelBase.cs ViewModels\RelayCommand.cs ViewModels\Models.cs Services\ActivityHub.cs Services\Abstractions.cs Services\ServerFactory.cs Services\NetworkInfo.cs Services\FtpServer.cs Services\SftpServer.cs Services\Sandbox.cs Services\ScpSession.cs Services\AppSettings.cs Services\SettingsStore.cs Services\WindowsFirewall.cs Services\AppSettingsService.cs ViewModels\LogTokenizer.cs ViewModels\LogViewModel.cs ViewModels\ActivityViewModel.cs ViewModels\ServerViewModel.cs ViewModels\FirewallViewModel.cs ViewModels\SettingsViewModel.cs Views\Bindings.cs Views\SettingsForm.cs Views\Theme.cs) do (
+for %%f in (ServYo.csproj Program.cs Views\MainForm.cs Views\Controls.cs Views\WinFormsServices.cs ViewModels\MainViewModel.cs ViewModels\ViewModelBase.cs ViewModels\RelayCommand.cs ViewModels\Models.cs Services\ActivityHub.cs Services\Abstractions.cs Services\ServerFactory.cs Services\NetworkInfo.cs Services\FtpServer.cs Services\SftpServer.cs Services\Sandbox.cs Services\ScpSession.cs Services\AppSettings.cs Services\SettingsStore.cs Services\WindowsFirewall.cs Services\AppSettingsService.cs ViewModels\LogTokenizer.cs ViewModels\LogViewModel.cs ViewModels\ActivityViewModel.cs ViewModels\ServerViewModel.cs ViewModels\FirewallViewModel.cs ViewModels\SettingsViewModel.cs Views\Bindings.cs Views\SettingsForm.cs Views\Theme.cs) do (
     if not exist "%%f" (
         call :log "ERROR: missing file %%f"
         goto :fail
@@ -50,7 +50,7 @@ if exist bin rmdir /s /q bin
 
 REM ---------- 4. restore ----------
 call :log "[4/5] Restoring packages (first run downloads the .NET runtime pack, needs internet)"
-dotnet restore SimpleFtp.csproj >> "%LOG%" 2>&1
+dotnet restore ServYo.csproj >> "%LOG%" 2>&1
 set "RC=!errorlevel!"
 if not "!RC!"=="0" (
     call :log "ERROR: restore failed with exit code !RC!"
@@ -61,7 +61,7 @@ call :log "      restore OK"
 
 REM ---------- 5. publish ----------
 call :log "[5/5] Building and publishing (can take a minute)"
-dotnet publish SimpleFtp.csproj -c Release -o dist --no-restore -nologo >> "%LOG%" 2>&1
+dotnet publish ServYo.csproj -c Release -o dist --no-restore -nologo >> "%LOG%" 2>&1
 set "RC=!errorlevel!"
 if not "!RC!"=="0" (
     call :log "ERROR: publish failed with exit code !RC!"

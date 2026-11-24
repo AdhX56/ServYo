@@ -23,7 +23,7 @@ This produces a single self-contained `dist\ServYo.exe` (no .NET install needed
 to run it). Or build directly:
 
 ```
-dotnet publish SimpleFtp.csproj -c Release
+dotnet publish ServYo.csproj -c Release
 ```
 
 ## Licence
