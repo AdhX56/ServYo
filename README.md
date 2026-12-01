@@ -28,8 +28,8 @@ dotnet publish ServYo.csproj -c Release
 
 ## Licence
 
-ServYo's own source code is Copyright (c) 2026. All rights reserved. No licence
-is granted to reuse or redistribute it; it is published here for reference only.
+ServYo's own source code 
+feel free to reuse or redistribute 
 
 ServYo bundles the Ubuntu typeface, which is Copyright 2011 Canonical Ltd. and is
 licensed separately under the Ubuntu Font Licence 1.0. See
