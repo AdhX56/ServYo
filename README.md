@@ -1,6 +1,6 @@
 # ServYo
 
-A simple FTP / SFTP / SCP server for Windows, with an Ubuntu-style interface.
+A simple FTP / SFTP / SCP server for Windows
 
 - FTP, SFTP and SCP in one app; pick the protocols you want and press **Start**.
 - Serves a single folder, sandboxed so clients cannot escape it.
